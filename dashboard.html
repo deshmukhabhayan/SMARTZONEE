@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartZone — Dashboard</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif}
+    body{min-height:100vh;background:linear-gradient(120deg,#1a1a2e,#16213e);color:white;overflow-x:hidden}
+    header{background:rgba(0,0,0,0.4);backdrop-filter:blur(6px);padding:15px 40px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:1000}
+    h1{color:#00adb5;font-size:1.7rem}
+    nav a{color:white;margin:0 12px;text-decoration:none;font-size:1rem;transition:0.3s}
+    nav a:hover{color:#00adb5}
+    .dashboard{padding:50px 20px;text-align:center}
+    .dashboard h2{color:#00adb5;margin-bottom:10px}
+    .dashboard p{color:#ccc;margin-bottom:40px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:25px;max-width:1000px;margin:auto}
+    .card{background:rgba(255,255,255,0.1);padding:25px;border-radius:15px;box-shadow:0 8px 25px rgba(0,0,0,0.3);transition:0.3s}
+    .card:hover{background:rgba(255,255,255,0.2);transform:translateY(-6px)}
+    .card h3{color:#00adb5;margin-bottom:10px}
+    .logout-btn{display:inline-block;margin-top:40px;padding:10px 25px;background:#00adb5;color:white;border:none;border-radius:8px;text-decoration:none;font-weight:600;transition:0.3s}
+    .logout-btn:hover{background:#02c9d1;transform:translateY(-3px)}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SmartZone Dashboard</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Logout</a>
+    </nav>
+  </header>
+
+  <section class="dashboard">
+    <h2>Welcome to Your Dashboard</h2>
+    <p>Explore everything SmartZone has to offer — learning, entertainment, travel, and more!</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>🎓 E-Learning</h3>
+        <p>Access interactive online courses and tutorials.</p>
+      </div>
+      <div class="card">
+        <h3>📚 Library</h3>
+        <p>Search and read digital books anytime.</p>
+      </div>
+      <div class="card">
+        <h3>🎵 Music</h3>
+        <p>Listen to songs and create your own playlists.</p>
+      </div>
+      <div class="card">
+        <h3>🌍 Travel</h3>
+        <p>Plan and book your trips with SmartZone Travel.</p>
+      </div>
+      <div class="card">
+        <h3>🧩 Quizzes</h3>
+        <p>Challenge your brain with daily quizzes.</p>
+      </div>
+      <div class="card">
+        <h3>🎙️ Podcasts</h3>
+        <p>Listen to your favorite podcast shows.</p>
+      </div>
+      <div class="card">
+        <h3>🍔 Food Blog</h3>
+        <p>Explore recipes and food reviews from around the world.</p>
+      </div>
+      <div class="card">
+        <h3>📰 News</h3>
+        <p>Stay updated with trending topics and world news.</p>
+      </div>
+    </div>
+
+    <a href="login.html" class="logout-btn">Logout</a>
+  </section>
+</body>
+</html>
